@@ -4,6 +4,7 @@
 - [ ] _Purchase Requests>Request Details>Submit Purchase Request for Review_
 - [ ] _Purchase Reviews>Review Purchase Requests>Review Purchase Request Details_
 
+_Purchase Requests>Request Details_
 **"BUDGET Review" (formerly old PURCHASE REVIEW)**
 
 - [ ] 1. Returned to Requester
