@@ -1,6 +1,3 @@
-# FINANCE AND ADMINISTRATION PORTAL:
-REQUESTER/APPROVER HELP GUIDE
-
 ### Table of Contents:
 * [About Purchase Requests](#about-purchase-requests)
 * [Find a Purchase Request](#find-a-purchase-request)
