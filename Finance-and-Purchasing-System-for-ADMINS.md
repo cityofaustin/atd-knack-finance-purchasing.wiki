@@ -1,4 +1,3 @@
-# FINANCE ADMINISTRATOR HELP GUIDE
 ## TABLE OF CONTENTS
 * Account Administration
 * Edit Purchase Requests
