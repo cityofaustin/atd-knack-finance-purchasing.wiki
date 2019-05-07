@@ -21,13 +21,13 @@ The overall workflow is:
  
 Each purchase request may have one of these request statuses:
 STATUS and DESCRIPTION
-* NOT SUBMITTED - The purchase request has been created by not submitted. 
-* WAITING FOR APPROVAL - The purchase request has been submitted for approval review.
-* RETURNED - When the approver has returned the purchase request to the requester for modifications.
-* REJECTED - When the approver has rejected the purchase request, the request is no longer active.
-* APPROVED - When the request has been reviewed by and approved by the supervisor, division manager, and     finance staff.
-* COMPLETED - The request has been processed through finance and has been purchased.
-* CANCELLED - The purchase request is no longer required and is cancelled.
+* **NOT SUBMITTED** - The purchase request has been created by not submitted. 
+* **WAITING FOR APPROVAL** - The purchase request has been submitted for approval review.
+* **RETURNED** - When the approver has returned the purchase request to the requester for modifications.
+* **REJECTED** - When the approver has rejected the purchase request, the request is no longer active.
+* **APPROVED** - When the request has been reviewed by and approved by the supervisor, division manager, and     finance staff.
+* **COMPLETED** - The request has been processed through finance and has been purchased.
+* **CANCELLED** - The purchase request is no longer required and is cancelled.
 
 ### FIND A PURCHASE REQUEST 
 1.	From the “Home” page: https://atd.knack.com/finance-purchasing#home/
@@ -43,22 +43,22 @@ STATUS and DESCRIPTION
 
 _REQUEST INFORMATION_
 **Purchase Type**: How item(s) will be purchased
-* GAX: General Accounting Expenditure
-* DO: Delivery Order
-* PO: Purchase Order
-* CT: Central Transaction
-* RQM: Request for Agreement
-* Pro Card 
+* **GAX**: General Accounting Expenditure
+* **DO**: Delivery Order
+* **PO**: Purchase Order
+* **CT**: Central Transaction
+* **RQM**: Request for Agreement
+* **Pro Card**: using Pro Card
 
 **Office Location Code:** Financial code relating to office location 
-  *   ATDWHSE
+  * ATDWHSE
   * Active Transportation | TP39
   * ATD-Markings Section | TP13
   * COA-Meter Shop | TP32
-  * COA Transportation/Barton Oaks | TPB (NEW!)
-  * COA Transportation/Toomey | TPT (NEW!)
-  * COA Transportation/8700 Cameron | TP87 (NEW!)
-  * COA Transportation/8900 | TP89 (NEW!)
+  * COA Transportation/Barton Oaks | TPB **(NEW!)**
+  * COA Transportation/Toomey | TPT **(NEW!)**
+  * COA Transportation/8700 Cameron | TP87 **(NEW!)**
+  * COA Transportation/8900 | TP89 **(NEW!)**
   * Office of Directors | TP35
   * Parking Enforcement | TPS
   * Planning | TP38
