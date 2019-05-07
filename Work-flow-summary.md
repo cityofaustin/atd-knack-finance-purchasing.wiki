@@ -1,6 +1,6 @@
 # Finance and Purchasing <h1>
 
-## Workflow summary <h2>
+## Work flow summary <h2>
 
 1. Requester starts a **Purchase Request** (PR)
 2. Requester completes **Purchase Request** on the **Purchase Request details** page
