@@ -12,3 +12,4 @@
 5. We edit the [users record](https://atd.knack.com/finance-purchasing#results/account-administration/edit-account/5bd08db061e8cf20717cd9f7/) 
 6. Change `User Status` from "inactive" to "active" 
 7. Click `Submit` button 
+8. If the user fails, and has created an account, go to their account details page and email user the link to the quiz(----------------> Link to QUIZ).
